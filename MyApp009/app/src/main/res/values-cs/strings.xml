@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">MyNoteHub</string>
+
+    <!-- Hlavní obrazovka -->
+    <string name="title_my_notes">Moje poznámky</string>
+    <string name="search_hint">Hledat poznámky…</string>
+    <string name="add_note">Přidat poznámku</string>
+    <string name="empty_list">Zatím tu nejsou žádné poznámky.</string>
+    <string name="filter_all_categories">Všechny kategorie</string>
+    <string name="filter_all_tags">Všechny štítky</string>
+
+    <!-- Přidání / editace -->
+    <string name="hint_title">Název poznámky</string>
+    <string name="hint_content">Popis poznámky</string>
+    <string name="label_category">Kategorie</string>
+    <string name="label_tag">Štítek</string>
+    <string name="hint_tag">Štítek (nepovinné), např. android</string>
+    <string name="save_note">Uložit poznámku</string>
+    <string name="save_changes">Uložit změny</string>
+    <string name="title_add_note">Nová poznámka</string>
+    <string name="title_edit_note">Upravit poznámku</string>
+    <string name="created_at">Vytvořeno: %1$s</string>
+    <string name="fill_title_and_content">Vyplň název i popis</string>
+    <string name="note_deleted">Poznámka smazána</string>
+    <string name="note_not_found">Poznámka nebyla nalezena</string>
+
+    <!-- Ikony -->
+    <string name="cd_edit">Upravit</string>
+    <string name="cd_delete">Smazat</string>
+
+    <!-- Kategorie -->
+    <string name="category_general">Obecné</string>
+    <string name="category_school">Škola</string>
+    <string name="category_work">Práce</string>
+    <string name="category_personal">Osobní</string>
+</resources>

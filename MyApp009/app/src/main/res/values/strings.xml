@@ -1,0 +1,37 @@
+<resources>
+    <!-- Výchozí jazyk = angličtina, česky viz values-cs/strings.xml -->
+    <string name="app_name">MyNoteHub</string>
+
+    <!-- Main screen -->
+    <string name="title_my_notes">My notes</string>
+    <string name="search_hint">Search notes…</string>
+    <string name="add_note">Add note</string>
+    <string name="empty_list">No notes here yet.</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="filter_all_tags">All tags</string>
+
+    <!-- Add / edit -->
+    <string name="hint_title">Note title</string>
+    <string name="hint_content">Note description</string>
+    <string name="label_category">Category</string>
+    <string name="label_tag">Tag</string>
+    <string name="hint_tag">Tag (optional), e.g. android</string>
+    <string name="save_note">Save note</string>
+    <string name="save_changes">Save changes</string>
+    <string name="title_add_note">New note</string>
+    <string name="title_edit_note">Edit note</string>
+    <string name="created_at">Created: %1$s</string>
+    <string name="fill_title_and_content">Fill in both title and description</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="note_not_found">Note not found</string>
+
+    <!-- Icons -->
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+
+    <!-- Categories -->
+    <string name="category_general">General</string>
+    <string name="category_school">School</string>
+    <string name="category_work">Work</string>
+    <string name="category_personal">Personal</string>
+</resources>
